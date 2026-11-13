@@ -733,26 +733,40 @@
   .case-card-1::before,
   .case-card-3::before,
   .case-card-5::before { font-size: 190px; }
-  .case-visual,
-  .case-card-1 .case-visual,
-  .case-card-3 .case-visual,
-  .case-card-5 .case-visual { aspect-ratio: 16 / 9; padding: 18px 16px; }
+  .case-card,
+  .case-body,
+  .case-copy { min-width: 0; }
 }
 
 .case-visual {
+  min-width: 0;
   background: var(--paper);
   border: 2px solid var(--ink);
   border-radius: 0;
   padding: 20px 24px;
-  aspect-ratio: 3 / 1;
 }
 .case-card-1 .case-visual,
 .case-card-3 .case-visual,
 .case-card-5 .case-visual {
-  aspect-ratio: 30 / 7;
   padding: 28px 32px;
 }
+/* The SVG is absolutely positioned inside a frame sized purely by
+   aspect-ratio. An in-flow SVG with height:100% is unresolvable in
+   WebKit (iOS Safari/Chrome) inside these nested flex columns — it falls
+   back to a huge intrinsic size and blows the card past the viewport.
+   Out of flow, it can't contribute to the frame's size at all. */
+.case-visual-frame {
+  position: relative;
+  aspect-ratio: 3 / 1;
+}
+.case-card-1 .case-visual-frame,
+.case-card-3 .case-visual-frame,
+.case-card-5 .case-visual-frame {
+  aspect-ratio: 30 / 7;
+}
 .case-visual-svg {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   display: block;

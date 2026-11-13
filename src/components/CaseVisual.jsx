@@ -113,7 +113,9 @@ export default function CaseVisual({ kind }) {
   if (!Cmp) return null;
   return (
     <div className="case-visual">
-      <Cmp />
+      <div className="case-visual-frame">
+        <Cmp />
+      </div>
     </div>
   );
 }
