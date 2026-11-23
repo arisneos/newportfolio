@@ -13,7 +13,7 @@ export default function Hero({ titleRef, fadeRef, wordRef }) {
           <span className="dot">.</span>
         </div>
         <p className="hero-statement" ref={titleRef}>
-          Design leader<span className="hero-statement-sep" aria-hidden="true" />
+          Product designer<span className="hero-statement-sep" aria-hidden="true" />
           builds &amp; ships code
         </p>
         <h1 className="hero-headline">
