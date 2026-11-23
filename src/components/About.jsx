@@ -9,7 +9,7 @@ export default function About() {
         </div>
         <div className="about-body">
           <p>
-            I've spent 10+ years shaping digital products across enterprise, e-commerce,
+            I've spent 14+ years shaping digital products across enterprise, e-commerce,
             and B2B SaaS &mdash; and the last 5+ building and leading design teams, from
             informally organizing cross-functional groups to building a design and
             research function from zero.
@@ -17,12 +17,12 @@ export default function About() {
           <p>
             I hire, manage, and ship at the same time. I stay hands-on enough in code and
             AI tooling to change how a team works, not just what it produces &mdash;
-            evidenced by a company-wide AI initiative that cut tooling costs 60%, and my
-            current role mentoring a design team on AI-native workflows as their named
-            AI Ambassador.
+            evidenced by a design system I reverse-engineered, a design wiki and a
+            Mantine UI 9.7 re-skin I'm releasing for free, and my current role mentoring
+            a design team on AI-native workflows as their named AI Ambassador.
           </p>
           <p>
-            I'm currently deepening my engineering fundamentals through a formal
+            I'm currently deepening my engineering knowledge through a formal
             Computer Science degree, and hold an MBA from the University of Derby.
           </p>
         </div>

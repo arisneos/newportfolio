@@ -103,26 +103,30 @@ const caseStudies = [
     ],
   },
   {
-    id: 'etg-ai-cost',
-    tag: '04 — ETG Group',
-    visual: 'costbars',
+    id: 'etg-design-system',
+    tag: '04 \u2014 ETG Group',
+    visual: 'tokens',
     company: 'ETG Group',
     role: 'UX Lead, Pre-Booking Experience',
-    title: 'Systems thinking, applied',
-    hook: `A company-wide AI tooling cost noticed from a design chair, prototyped as a working system, and rolled out to cut costs 60%.`,
-    chips: [{ before: 'cloud AI', after: '60% cheaper' }],
+    title: 'Reverse-engineering a design system',
+    hook: `A new fraud tool needed its own look and a UI that design and engineering could build from together. I reverse-engineered Mantine UI and rebuilt it as a custom system \u2014 in Figma and in our existing codebase, joined by design tokens.`,
+    chips: [{ before: 'Mantine UI', after: 'custom + tokens' }],
     sections: [
       {
-        heading: 'The observation',
-        body: `Working across design, research, and lightweight coding day to day, I noticed routine AI-assisted tasks were running almost entirely through paid cloud tools, on hardware that was mostly sitting idle outside those calls. It read less like a design problem than an infrastructure one \u2014 but it was costing the company real money.`,
+        heading: 'Context',
+        body: `ETG was building a new internal fraud detection tool, and it needed a UI foundation that fit the product rather than a stock component library. The codebase already used Mantine UI, so the practical route was to customize Mantine instead of replacing it.`,
       },
       {
-        heading: 'The proposal',
-        body: `I proposed and built a proof of concept for running local LLMs (12\u201332GB class) directly on the team's existing hardware, as a substitute for cloud AI tools on routine, non-critical tasks: everyday coding help, design ideation, first-pass research synthesis.`,
+        heading: 'The approach',
+        body: `I reverse-engineered the Mantine UI design system: how its components, variants, states and styling rules fit together, and where its defaults could be changed without fighting the library. That gave me a complete picture to build a custom version on top of, instead of restyling components one at a time.`,
       },
       {
-        heading: 'Result',
-        body: `The proof of concept worked well enough to roll out company-wide, cutting AI tooling costs by 60%. It wasn't prompted by a brief or a stakeholder ask \u2014 it came from noticing a systemic inefficiency and following it through to a measurable, company-wide result.`,
+        heading: 'Tokens as the bridge',
+        body: `I integrated the custom system into both Figma and the existing codebase using design tokens. Colors, spacing, type and component styling are defined once as tokens and used on both sides, so the Figma components and the coded components come from the same decisions.`,
+      },
+      {
+        heading: 'Where it stands',
+        body: `The system now underpins the fraud tool we're developing. I'm also preparing a stock, non-company version of the Mantine UI 9.7 re-skin, with a design wiki, to release for free.`,
       },
     ],
   },
@@ -133,7 +137,7 @@ const caseStudies = [
     company: 'ETG Group',
     role: 'Named AI Ambassador, UX team',
     title: 'Scaling AI fluency across a team',
-    hook: 'From solving my own AI cost problem to being trusted to raise an entire team\u2019s ceiling \u2014 named AI Ambassador, mentoring on Figma agents and Claude Code, and now median prototyping time is down 75%.',
+    hook: 'Trusted to raise an entire team\u2019s ceiling \u2014 named AI Ambassador, mentoring on Figma agents and Claude Code, and now median prototyping time is down 75%.',
     chips: [
       { before: '8h', after: '2h prototyping' },
       { before: 'file drift', after: '80% cleaner' },
@@ -141,7 +145,7 @@ const caseStudies = [
     sections: [
       {
         heading: 'Context',
-        body: `The local LLM initiative solved a cost problem, but it also made me the person people came to when they wanted to know what AI could actually do for design work. That reputation turned into a formal mandate: I was named AI Ambassador for the UX team, with an open brief to raise the team's AI fluency, not just my own.`,
+        body: `I became the person people came to when they wanted to know what AI could actually do for design work. That reputation turned into a formal mandate: I was named AI Ambassador for the UX team, with an open brief to raise the team's AI fluency, not just my own.`,
       },
       {
         heading: 'The mandate',
@@ -157,7 +161,7 @@ const caseStudies = [
       },
       {
         heading: 'Reflection',
-        body: `The local LLM story was about me solving a problem. This one is about turning that into something a team can rely on without me in the room \u2014 the same shift from individual contribution to force multiplication that defines the WeatherXM story, at a different scale.`,
+        body: `This was about turning my own AI fluency into something a team can rely on without me in the room \u2014 the same shift from individual contribution to force multiplication that defines the WeatherXM story, at a different scale.`,
       },
     ],
   },

@@ -177,13 +177,8 @@
 }
 /* The huge brutalist statement that replaces the old small eyebrow —
    Archivo Black instead of the site's usual grotesk, because at this
-   size a merely-bold weight reads thin. Opacity/transform below are set
-   inline by useTransformHandoff on scroll; these are just base state +
-   transition timing. */
+   size a merely-bold weight reads thin. */
 .hero-statement {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
   font-family: var(--font-brutal);
   font-size: clamp(34px, 6.4vw, 88px);
   line-height: 0.96;
@@ -191,14 +186,6 @@
   text-transform: uppercase;
   color: var(--ink);
   margin: 0 0 36px;
-  transition: opacity 0.2s linear, transform 0.2s linear;
-}
-.hero-statement-sep {
-  display: inline-block;
-  width: 0.26em;
-  height: 0.26em;
-  margin: 0 0.22em;
-  background: var(--signal);
 }
 .hero-headline {
   font-family: var(--font-display);
@@ -208,38 +195,7 @@
   letter-spacing: -0.01em;
   margin: 0;
   max-width: 760px;
-}
-/* The word itself: sits inline here, turns signal-blue on scroll, then
-   (once the rest of the sentence has faded) hands off to the fixed
-   .scroll-word-clone below, which travels to WorkSection and docks. */
-.hero-fade {
-  display: inline;
   color: var(--paper-mid);
-  transition: opacity 0.2s linear, transform 0.2s linear;
-}
-.hero-anchor {
-  display: inline;
-  color: var(--paper-mid);
-  transition: opacity 0.15s linear, color 0.3s ease;
-}
-/* The traveling clone — position/size are set inline every scroll frame
-   by useTransformHandoff; this is just its constant styling. Anchored
-   at (0,0) with a transform so translate() coordinates map directly to
-   viewport pixels. */
-.scroll-word-clone {
-  position: fixed;
-  top: 0;
-  left: 0;
-  transform: translate(-9999px, -9999px);
-  font-family: var(--font-display);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  color: var(--signal);
-  opacity: 0;
-  white-space: nowrap;
-  pointer-events: none;
-  z-index: 50;
-  transition: opacity 0.15s linear;
 }
 .hero-chips {
   display: flex;
@@ -325,26 +281,6 @@
 }
 
 .work { background: var(--paper); }
-/* Docking point for the traveling clone — invisible until it arrives
-   (see useTransformHandoff), then the surrounding heading fades in
-   around it via .work-rest, followed by .work-reveal after a delay. */
-.work-anchor {
-  color: var(--signal);
-  opacity: 0;
-  display: inline-block;
-  transition: opacity 0.15s linear;
-}
-.work-rest {
-  display: inline;
-  opacity: 0;
-  transform: translateY(10px);
-  transition: opacity 0.5s ease, transform 0.5s ease;
-}
-.work-reveal {
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.6s ease 0.25s, transform 0.6s ease 0.25s;
-}
 .section-subtitle {
   font-size: 17px;
   line-height: 1.5;
@@ -956,4 +892,65 @@
 @media (max-width: 860px) {
   .cs-article-header h1 { font-size: 34px; }
   .cs-list-item { flex-direction: column; gap: 8px; }
+}
+
+/* The pinned "fly through a letter" stage. The hero and the Work heading are
+   two stacked layers inside one sticky viewport; useZoomThrough scrubs their
+   transforms from scroll position. The stage's height is the scroll distance
+   the move takes. */
+.zoom-stage {
+  position: relative;
+  height: 360vh;
+}
+.zoom-pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--paper);
+}
+.zoom-layer {
+  position: absolute;
+  inset: 0;
+}
+.zoom-layer-hero { z-index: 2; }
+.zoom-layer-hero .hero {
+  height: 100%;
+  min-height: 0;
+  background: transparent;
+}
+.zoom-layer-work {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  opacity: 0; /* the scroll hook brings it in */
+}
+.work-intro { padding-bottom: 14vh; }
+.work-intro .section-title {
+  font-size: clamp(36px, 5.2vw, 76px);
+  margin: 0 0 20px;
+}
+.work-intro .section-subtitle { margin: 0; }
+/* Anchor for #work: the scroll position where the Work heading has settled. */
+.zoom-end-anchor {
+  position: absolute;
+  left: 0;
+  top: calc(100% - 100vh);
+  width: 1px;
+  height: 0;
+}
+/* No scroll-driven motion: just stack the hero and the Work heading. */
+@media (prefers-reduced-motion: reduce) {
+  .zoom-stage { height: auto; }
+  .zoom-pin {
+    position: static;
+    height: auto;
+    overflow: visible;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .zoom-layer { position: static; }
+  .zoom-layer-work { opacity: 1; padding: 48px 0 0; }
+  .zoom-layer-hero .hero { height: auto; min-height: 92vh; }
 }

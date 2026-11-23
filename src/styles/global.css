@@ -4,9 +4,8 @@
 * { box-sizing: border-box; }
 
 /* Disable iOS WebKit's automatic text inflation (also affects Chrome on
-   iOS). Without this it boosts the hero/Work display text and the fixed
-   "transformations" clone, whose size useTransformHandoff sets from the
-   un-inflated computed font-size — so sizes look huge and mismatched. */
+   iOS). Without this it boosts the hero/Work display text, so the sizes
+   measured by useZoomThrough no longer match what is drawn. */
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;

@@ -2,7 +2,7 @@ import React from 'react';
 const stats = [
   { num: '5+ yrs', label: 'Escalating leadership, 4 companies' },
   { num: '0\u21924', label: 'Design team built from scratch' },
-  { num: '60%', label: 'AI tooling cost cut, company-wide' },
+  { num: '1\u21922', label: 'One token set shared by Figma and code' },
   { num: '80%', label: 'File clutter removed via AI + design system' },
 ];
 

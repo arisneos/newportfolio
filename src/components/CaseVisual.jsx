@@ -41,12 +41,17 @@ function Network() {
   );
 }
 
-function CostBars() {
+function Tokens() {
+  // One source feeding two outputs: tokens in the middle, Figma and code on the right.
   return (
-    <svg viewBox="0 0 200 110" className="case-visual-svg">
-      <line x1="0" y1="100" x2="200" y2="100" stroke="var(--paper-mid)" strokeOpacity="0.3" />
-      <rect x="50" y="20" width="36" height="80" rx="4" fill="var(--delta-before)" />
-      <rect x="130" y="68" width="36" height="32" rx="4" fill="var(--delta-after)" />
+    <svg viewBox="0 0 340 110" className="case-visual-svg">
+      <rect x="10" y="38" width="34" height="34" rx="4" fill="var(--delta-before)" />
+      <line x1="48" y1="55" x2="120" y2="55" stroke="var(--paper-mid)" strokeOpacity="0.4" strokeWidth="3" />
+      <rect x="124" y="39" width="32" height="32" fill="var(--signal)" transform="rotate(45 140 55)" />
+      <line x1="170" y1="52" x2="262" y2="25" stroke="var(--paper-mid)" strokeOpacity="0.4" strokeWidth="3" />
+      <line x1="170" y1="58" x2="262" y2="85" stroke="var(--paper-mid)" strokeOpacity="0.4" strokeWidth="3" />
+      <rect x="266" y="10" width="30" height="30" rx="4" fill="var(--delta-after)" />
+      <rect x="266" y="70" width="30" height="30" rx="4" fill="var(--delta-after)" />
     </svg>
   );
 }
@@ -103,7 +108,7 @@ function LevelPath() {
 const kinds = {
   trajectory: Trajectory,
   network: Network,
-  costbars: CostBars,
+  tokens: Tokens,
   cleanup: Cleanup,
   levelpath: LevelPath,
 };
