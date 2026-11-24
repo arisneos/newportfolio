@@ -4,34 +4,50 @@ const caseStudies = [
     tag: '01 — WeatherXM',
     visual: 'trajectory',
     company: 'WeatherXM',
-    role: 'Head of Design (0\u21921 team building)',
+    role: 'Head of Design (0→1 team building)',
     title: 'From bottleneck to force multiplier',
-    hook: 'A $0-revenue MVP with no clear customer, rebuilt around real research into a $10K MRR product \u2014 while building the team and process that made it repeatable.',
+    hook: 'A subscription product with $0 revenue and no clear customer. Research found the wedge, I turned a Grafana dashboard into a product inside the product, and Pro reached $10K MRR.',
     chips: [
       { before: '$0', after: '$10K MRR' },
       { before: '0.1%', after: '2% conv.' },
-      { before: '1', after: '4 designers' },
+      { before: '6-month redesign', after: '4 shippable phases' },
     ],
     sections: [
       {
         heading: 'Context',
-        body: `I joined WeatherXM as the first design hire, reporting into the CPO. WeatherXM Pro \u2014 a subscription product layered on top of the company's crowdsourced weather station network \u2014 had already shipped a 20-day MVP under business pressure, with no research behind it. My mandate was broad and undefined: fix Pro, and figure out what "design" should even mean at this company along the way.`,
+        body: `I joined WeatherXM as the first design hire, reporting into the CPO. WeatherXM Pro — a subscription product layered on top of the company's crowdsourced weather station network — had shipped as a 20-day MVP under business pressure, with no research behind it. The mandate was broad: fix Pro.`,
       },
       {
-        heading: 'The bottleneck',
-        body: `The V1 numbers told the real story before any user did: 1,200 monthly users, $0 revenue. An early project retro put it bluntly \u2014 there was no clear value proposition and no research in place. I was also the only designer in the building, so every roadmap decision ran through one person. The most urgent early task wasn't fixing Pro directly, it was building a team that could.`,
+        heading: 'The problem',
+        body: `The V1 numbers told the story before any user did: 1,200 monthly users and $0 revenue. An early project retro put it bluntly — there was no clear value proposition and no research in place. The question V1 had skipped was the one that mattered: who is this for, and why would they pay?`,
       },
       {
-        heading: 'Hiring philosophy',
-        body: `Rather than hire for polish, I built a custom two-day exercise: re-ideate a weather app from scratch, live, under time pressure \u2014 a test of how someone thinks under ambiguity, not a portfolio review. Over nine months I grew the team from one to four: a designer to take over the companion apps, a research specialist who stood up two ongoing Discord research panels, and a third designer who owned the design system and a growing backlog of design debt.`,
+        heading: 'Discovery',
+        body: `We answered it with 30+ interviews, two focus groups, four surveys and continuous analytics, plus direct validation at industry meteorology expos. The people who kept the project alive were the agritech community: farmers who had already put their faith in the network and could see the value it gave them. The research surfaced Forecast Accuracy Tracking (FACT) as the real product wedge.`,
       },
       {
-        heading: 'Turning research into a roadmap',
-        body: `We went back to the question V1 had skipped: who is this for, and why would they pay? That meant 30+ interviews, two focus groups, four surveys, and continuous analytics \u2014 plus direct validation at industry meteorology expos. That work surfaced Forecast Accuracy Tracking (FACT) as the real product wedge. A full redesign was estimated at six months of dev time, which wasn't viable, so we broke it into four shippable phases instead of one big bet.`,
+        heading: 'The call',
+        body: `FACT already existed, but only as a Grafana dashboard. It was my call to turn it into a full-fledged product inside the product. A full redesign was estimated at six months of dev time, which wasn't viable, so we broke it into four shippable phases instead of one big bet.`,
+      },
+      {
+        heading: 'What we cut',
+        body: `We killed the existing UI and rewrote it, keeping only the bare minimum of what users already knew. What the product lacked was depth: the network held a great deal of detailed data that the interface barely surfaced. The rebuild added in-depth explanation for each metric, so that data finally reached the user.`,
       },
       {
         heading: 'Results',
-        body: `The interim FACT release moved conversion from 0.1% to 2% within a month, with a 40% higher acceptance rate in post-mortem research. The full rollout took Pro from $0 to 5,000 unique users and $10,000 MRR, while the underlying station network scaled from roughly 2,000 to over 10,000 worldwide.`,
+        body: `The interim FACT release moved free-to-paid conversion from 0.1% to 2% within a month, with a 40% higher acceptance rate in post-mortem research. The full rollout took Pro from $0 to 5,000 unique users and $10,000 MRR, while the underlying station network scaled from roughly 2,000 to over 10,000 worldwide.`,
+      },
+      {
+        heading: 'Beyond the subscription',
+        body: `The data also drew larger companies, who used our API for crop and weather forecasting. We then struck a deal with Meteoblue to use WeatherXM data to train and improve their AI model, which in turn made our own models better, with a 12% increase in their accuracy.`,
+      },
+      {
+        heading: 'The team behind it',
+        body: `I was the only designer in the building, so every roadmap decision ran through one person. Over nine months I grew the team to four, hiring with a two-day live exercise: re-ideate a weather app from scratch under time pressure. The hires covered the companion apps, ongoing research (two Discord research panels) and the design system and its design debt.`,
+      },
+      {
+        heading: 'What was next',
+        body: `The next step was a clearer differentiator from global GFS models: local forecasting, then hyperlocal forecasting, to show how much better local data works for everyone. I was also preparing a KYC-like process for station installation, where photos of a station would be analysed with AI to spot obstacles that make its data less useful.`,
       },
       {
         heading: 'Reflection',
