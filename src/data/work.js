@@ -15,7 +15,7 @@ const caseStudies = [
     sections: [
       {
         heading: 'Context',
-        body: `I joined WeatherXM as the first design hire, reporting into the CPO. WeatherXM Pro — a subscription product layered on top of the company's crowdsourced weather station network — had shipped as a 20-day MVP under business pressure, with no research behind it. The mandate was broad: fix Pro.`,
+        body: `I joined WeatherXM as the first design hire, reporting into the CPO, before WeatherXM Pro — a subscription product layered on top of the company's crowdsourced weather station network — launched. I helped ship it as a 20-day MVP under business pressure, with no research behind it. The mandate after launch was broad: fix Pro.`,
       },
       {
         heading: 'The problem',
@@ -23,11 +23,11 @@ const caseStudies = [
       },
       {
         heading: 'Discovery',
-        body: `We answered it with 30+ interviews, two focus groups, four surveys and continuous analytics, plus direct validation at industry meteorology expos. The people who kept the project alive were the agritech community: farmers who had already put their faith in the network and could see the value it gave them. The research surfaced Forecast Accuracy Tracking (FACT) as the real product wedge.`,
+        body: `We answered it with 30+ interviews, two focus groups, four surveys and continuous analytics in Mixpanel, plus direct validation at industry meteorology expos. The findings became four personas: big-data consumers, solution providers, system integrators and trial users. The people who kept the project alive were the agritech community: farmers who had already put their faith in the network and could see the value it gave them. The research surfaced Forecast Accuracy Tracking (FACT) as the real product wedge.`,
       },
       {
         heading: 'The call',
-        body: `FACT already existed, but only as a Grafana dashboard. It was my call to turn it into a full-fledged product inside the product. A full redesign was estimated at six months of dev time, which wasn't viable, so we broke it into four shippable phases instead of one big bet.`,
+        body: `FACT already existed, but only as a Grafana dashboard. It was my call to turn it into a full-fledged product inside the product. A full redesign was estimated at six months of dev time, which wasn't viable, so we broke it into four shippable phases instead of one big bet: an area forecast release, an interim FACT release to test the idea, a hyperlocal forecast release, and the full FACT and pricing plan release.`,
       },
       {
         heading: 'What we cut',
@@ -62,16 +62,16 @@ const caseStudies = [
     company: 'ETG Group',
     role: 'UX Lead, Pre-Booking Experience',
     title: 'Influence without authority',
-    hook: 'As the sole designer covering Payments and Fraud, I had no positional leverage to shape the roadmap \u2014 so I earned a seat at the table instead of waiting for one.',
+    hook: 'As the lead designer covering Payments and Fraud, I had no positional leverage to shape the roadmap \u2014 so I earned a seat at the table instead of waiting for one.',
     chips: [{ before: 'no seat', after: 'trusted input' }],
     sections: [
       {
         heading: 'Context',
-        body: `At ETG, I lead UX strategy across the flight booking funnel and mentor a group of designers. Within that, I'm the sole designer covering two of the highest-stakes, lowest-visibility surfaces in the product: Payments UX and an internal fraud detection system \u2014 surfaces that get treated as "solved" engineering problems until something breaks.`,
+        body: `At ETG, I lead UX strategy across the flight booking funnel. I directly lead five designers and mentor them, and I host two or more critiques and workshops every month for all 15 designers in the org. Within that, I'm the lead designer covering two of the highest-stakes, lowest-visibility surfaces in the product: Payments UX and an internal fraud detection system \u2014 surfaces that get treated as "solved" engineering problems until something breaks.`,
       },
       {
         heading: 'The problem',
-        body: `Payments and fraud tooling don't come with a built-in seat at the table. Roadmap decisions here are made by engineering and risk stakeholders first, with UX brought in late if at all. Being the only designer meant no positional leverage to change that by fiat \u2014 I had to earn input by being right often enough, and early enough, that leaving design out of a conversation started to feel like a mistake.`,
+        body: `Payments and fraud tooling don't come with a built-in seat at the table. Roadmap decisions here are made by engineering and risk stakeholders first, with UX brought in late if at all. Being the lead designer on these surfaces, without authority over engineering and risk, meant no positional leverage to change that by fiat \u2014 I had to earn input by being right often enough, and early enough, that leaving design out of a conversation started to feel like a mistake.`,
       },
       {
         heading: 'Approach',
@@ -96,7 +96,7 @@ const caseStudies = [
     hook: 'Long before "UX" was in my title, this Microsoft-incubated studio was the first time I designed for how a person actually moves through something — pacing, friction, and feedback loops, just for players instead of users.',
     chips: [
       { before: '2-person team', after: '1-month ship' },
-      { before: '0', after: '40K downloads' },
+      { before: '0', after: '50K in 3 months' },
     ],
     externalLink: { label: 'Play the game', url: 'https://apps.microsoft.com/detail/9nblggh5x2kd' },
     sections: [
@@ -114,7 +114,7 @@ const caseStudies = [
       },
       {
         heading: 'Results',
-        body: `We shipped with a two-person team in a single month. The game went on to reach roughly 40,000 downloads over the next five years, with reliable spikes in engagement every Halloween, before interest gradually tapered off.`,
+        body: `We shipped with a two-person team in a single month. The game reached 50,000 downloads within three months of launch. We made other titles too, and not all of them landed as well.`,
       },
     ],
   },

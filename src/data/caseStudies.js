@@ -83,6 +83,48 @@ Ultimately, the question is not whether designers should learn to code. The more
       },
     ],
   },
+  {
+    slug: 'experiments-that-taught-me-what-to-stop',
+    status: 'Case study',
+    date: '2015–2021',
+    title: 'Experiments that taught me what to stop',
+    subtitle: 'A/B tests, session recordings and interviews on two e-commerce stores',
+    hook: 'Two of the five changes I tested here never shipped. Knowing why is most of what I mean by experimentation.',
+    premise: `Conversion optimization looks like a steady climb from the outside. In practice, a good share of the ideas you test do not work, and most of the value is in finding that out cheaply.
+
+These are experiments I ran as the designer and researcher on two e-commerce stores, Celestino and Minoglou. The method was the same in both: find where people drop off in the analytics, change one thing at a time, test it on real traffic, and use research to understand why a number moved.`,
+    hypothesis: 'One change per test, measured on real traffic and explained by research, finds the changes worth shipping and the ones worth stopping.',
+    sections: [
+      {
+        heading: 'Celestino: finding the drop',
+        body: `GA4 showed that conversion on the product-page call to action had dropped. Before designing anything, the question was where on the page the call to action should live.`,
+      },
+      {
+        heading: 'The test: one change, three variants',
+        body: `I built three variants of the same product page and changed one thing only, the call-to-action placement. One was static above the fold, one static below the fold, and one sticky at the bottom of the screen. We ran the test on 10% of a base of roughly 1.5 million monthly users. The sticky version won by a small margin that was still statistically significant at that volume. Conversion rose 8% relative, from a 1.5% baseline to about 1.62%.`,
+      },
+      {
+        heading: 'Explaining the next drop with people',
+        body: `Numbers tell you what moved, not why. I interviewed 16 users, 8 from each of the segments in our personas, and found a second hurdle: the path from cart to checkout was not clear enough. Before acting, I sampled 100 users with Hotjar and watched recordings of them going through the flow on desktop and mobile web. The recordings confirmed the problem was real. I changed the cart to move people toward checkout faster, tested it on 10% of traffic, and gained another 2% relative. Together the two changes moved conversion by about 10%.`,
+      },
+      {
+        heading: 'The experiment we stopped',
+        body: `We also ran an A/B test of similar products at checkout, a quick impulse-buy section. At first it looked like a win. As the sample grew to statistical significance, conversion rate and cart value were the same with and without it, so we skipped the full development and rollout.`,
+      },
+      {
+        heading: 'Minoglou: the one-page checkout',
+        body: `At Minoglou, the store was ancientgreeksandals.com, the idea was to turn the multi-page cart and checkout into a single page. We ran it as an A/B test on 20% of the user base. Conversion fell 3% relative. The cause was cognitive load: everything we needed from the customer, on one page, was too much to take in at once.`,
+      },
+      {
+        heading: 'Polishing what already worked',
+        body: `I dropped the single page and made the multi-page flow better instead: login or register, shipping information, payment, then success or failure. Conversion rose 20% year on year, relative, from a low baseline of 0.9%. We measured it in Google Analytics 3.`,
+      },
+      {
+        heading: 'What I take from it',
+        body: `Both ideas that failed looked reasonable on paper. The impulse-buy section showed an early lift that faded as the sample grew, and the single-page checkout lost outright. That is why I run a test to significance, watch cart value as well as conversion, and let a result end an idea however good it sounded.`,
+      },
+    ],
+  },
 ];
 
 export default caseStudies;
